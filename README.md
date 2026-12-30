@@ -1,72 +1,27 @@
-# Hi 👋, I'm Abhinandan Khot
+# 💫 About Me:
+### 👨‍💻 About Me<br><br>- 🎓 I'm a **BCA Student** at KLE Society's BCA College, Nipani.<br>- 💻 I'm an aspiring **Software Developer** passionate about building innovative solutions.<br>- 🚀 Interested in **Full-Stack Development, Artificial Intelligence, Machine Learning and Cloud Computing**.<br>- 🐍 Experienced in working with **Python, Java, C, HTML, CSS and MySQL**.<br>- 🤖 Exploring AI technologies and developing practical projects.<br>- 📊 Worked on Machine Learning projects, including **Car Resale Price Prediction and Startup Founding Prediction**.<br>- ☁️ Learning cloud technologies and modern development tools.<br>- 🌱 Always eager to learn new technologies, improve my coding skills and solve real-world problems.<br>- 🤝 Open to collaborating on interesting **AI, ML and Full-Stack Development projects**.
 
-### BCA Student | Aspiring Software Developer | AI & Cloud Computing Enthusiast
 
-Passionate about Programming, Artificial Intelligence, Cloud Computing, and Full-Stack Development. I enjoy building projects, learning new technologies, and turning ideas into practical solutions.
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ABHINANDAN KHOT) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/itzz_abhiii.18x) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ABHINANDAN KHOT) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/X_Abhya18) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Abhinandan Khot) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:skechearabhya1817@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ABHINANDAN-KHOT-18&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ABHINANDAN-KHOT-18&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ABHINANDAN-KHOT-18&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-- 🔭 I'm currently working on **Multiple AI and Full-Stack Projects**
-- 🌱 I'm currently learning **Full-Stack Development, AI and Cloud Computing**
-- 👯 I'm interested in collaborating on **AI, Machine Learning & Full-Stack Development Projects**
-- 🤝 I'm continuously improving my **Problem-Solving, Development and Technical Skills**
-- 👨‍💻 All of my projects are available at [GitHub](https://github.com/ABHINANDAN-KHOT-18)
-- 💬 Ask me about **Python, Java, C, HTML, CSS, MySQL, Machine Learning and Web Development**
-- 📫 How to reach me: [**skechearabhya1817@gmail.com**](mailto\:skechearabhya1817@gmail.com)
-- 🎓 BCA Student at **KLE Society's BCA College, Nipani**
-- ⚡ Fun fact: **I love exploring new technologies and building projects while learning.**
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ABHINANDAN-KHOT-18&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
----
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### Connect with me:
-
-\<p align="left"> \<a href="[https://github.com/ABHINANDAN-KHOT-18](https://github.com/ABHINANDAN-KHOT-18)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" width="40" alt="GitHub"/> \</a> \<a href="[https://www.instagram.com/itzz_abhiii.18x/](https://www.instagram.com/itzz_abhiii.18x/)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" height="40" width="40" alt="Instagram"/> \</a> \<a href="[https://x.com/X_Abhya18](https://x.com/X_Abhya18)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=twitter](https://skillicons.dev/icons?i=twitter)" height="40" width="40" alt="X"/> \</a> \</p>
-
-### Languages and Tools:
-
-\<p align="left"> \<a href="[https://www.cprogramming.com/](https://www.cprogramming.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)" alt="C" width="40" height="40"/>\</a> \<a href="[https://www.python.org](https://www.python.org)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="40" height="40"/>\</a> \<a href="[https://www.java.com](https://www.java.com)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="40" height="40"/>\</a> \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" alt="HTML5" width="40" height="40"/>\</a> \<a href="[https://www.w3schools.com/css/](https://www.w3schools.com/css/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" alt="CSS3" width="40" height="40"/>\</a> \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="JavaScript" width="40" height="40"/>\</a> \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="MySQL" width="40" height="40"/>\</a> \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="Git" width="40" height="40"/>\</a> \<a href="[https://github.com/](https://github.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" alt="GitHub" width="40" height="40"/>\</a> \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" alt="VS Code" width="40" height="40"/>\</a> \<a href="[https://aws.amazon.com/](https://aws.amazon.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" alt="AWS" width="40" height="40"/>\</a> \</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=ABHINANDAN-KHOT-18&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=ABHINANDAN-KHOT-18&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### My Projects:
-
-- **Car Resale Price Prediction** – Machine Learning project.
-- **Startup Founding Prediction** – Machine Learning project.
-- **Placement Prediction** – Machine Learning project.
-- **Vikas AI** – Personal AI chatbot project.
-
----
-
-### Certifications & Learning:
-
-- Google AI Agents Intensive Course (Kaggle).
-- Cloud Computing – PrepInsta.
-- HTML – PrepInsta.
-
----
-
-### GitHub Stats:
-
-\<p>
-\<img align="center" src="[https://github-readme-stats.vercel.app/api?username=ABHINANDAN-KHOT-18&show_icons=true&locale=en&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=ABHINANDAN-KHOT-18\&show_icons=true\&locale=en\&theme=tokyonight)" alt="Abhinandan's GitHub Stats"/>
-\</p>
-
-### Most Used Languages:
-
-\<p>
-\<img align="center" src="[https://github-readme-stats.vercel.app/api/top-langs?username=ABHINANDAN-KHOT-18&show_icons=true&locale=en&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs?username=ABHINANDAN-KHOT-18\&show_icons=true\&locale=en\&layout=compact\&theme=tokyonight)" alt="Top Languages"/>
-\</p>
-
-### GitHub Contribution Streak:
-
-\<p>
-\<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=ABHINANDAN-KHOT-18&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=ABHINANDAN-KHOT-18\&theme=tokyonight)" alt="GitHub Streak"/>
-\</p>
-
----
-
-\<p align="center">
-\<b>Thanks for visiting my profile! 😊\</b>
-\<br/>
-Let's connect, collaborate and build something amazing together! 🚀
-\</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
